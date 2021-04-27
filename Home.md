@@ -17,6 +17,9 @@ Props two function calls on click:
 `onClick={(e) => {click(); handleClick(e)}}`
 
 
+JSX
+`const [isBooped, setIsBooped] = React.useState(false);`   
+
 ## Notes:
 
 ReactJs defines the following synthetic events for mouse events:   
@@ -27,8 +30,6 @@ onMouseMove onMouseOut onMouseOver onMouseUp
 
 We keep track of the "boop" state with a state hook, isBooped.
 
-JSX
-`const [isBooped, setIsBooped] = React.useState(false);`
 
 ## Links:   
 https://reactjs.org/docs/faq-styling.html   
