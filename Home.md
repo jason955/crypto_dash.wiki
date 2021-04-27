@@ -12,3 +12,6 @@ Map function example:
       )
     }
 ```
+
+Links:
+https://reactjs.org/docs/faq-styling.html
