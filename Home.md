@@ -38,3 +38,4 @@ https://upmostly.com/tutorials/react-onhover-event-handling-with-examples
 https://reactjs.org/docs/handling-events.html
 https://www.w3schools.com/howto/howto_css_modals.asp   
 https://www.codespot.org/css-hover-effects/   
+https://www.joshwcomeau.com/react/boop/#introduction   
