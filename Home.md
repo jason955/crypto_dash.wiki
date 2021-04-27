@@ -25,4 +25,5 @@ onMouseMove onMouseOut onMouseOver onMouseUp
 Links:   
 https://reactjs.org/docs/faq-styling.html   
 https://codeburst.io/4-four-ways-to-style-react-components-ac6f323da822   
-https://upmostly.com/tutorials/react-onhover-event-handling-with-examples
+https://upmostly.com/tutorials/react-onhover-event-handling-with-examples   
+https://reactjs.org/docs/handling-events.html
