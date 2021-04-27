@@ -25,7 +25,10 @@ onClick onContextMenu onDoubleClick onDrag onDragEnd onDragEnter onDragExit
 onDragLeave onDragOver onDragStart onDrop onMouseDown onMouseEnter onMouseLeave   
 onMouseMove onMouseOut onMouseOver onMouseUp   
 
+We keep track of the "boop" state with a state hook, isBooped.
 
+JSX
+`const [isBooped, setIsBooped] = React.useState(false);`
 
 ## Links:   
 https://reactjs.org/docs/faq-styling.html   
