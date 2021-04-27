@@ -17,7 +17,8 @@ Props two function calls on click:
 `onClick={(e) => {click(); handleClick(e)}}`
 
 
-JSX
+JSX: We keep track of the "boop" state with a state hook, isBooped.
+
 `const [isBooped, setIsBooped] = React.useState(false);`   
 
 ## Notes:
@@ -28,7 +29,6 @@ onClick onContextMenu onDoubleClick onDrag onDragEnd onDragEnter onDragExit
 onDragLeave onDragOver onDragStart onDrop onMouseDown onMouseEnter onMouseLeave   
 onMouseMove onMouseOut onMouseOver onMouseUp   
 
-We keep track of the "boop" state with a state hook, isBooped.
 
 
 ## Links:   
