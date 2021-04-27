@@ -13,7 +13,7 @@ Map function example:
       )
     }
 ```
-Props
+Props two function calls on click:   
 `onClick={(e) => {click(); handleClick(e)}}`
 
 
