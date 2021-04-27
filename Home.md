@@ -12,6 +12,15 @@ Map function example:
       )
     }
 ```
+34
+
+ReactJs defines the following synthetic events for mouse events:   
+
+onClick onContextMenu onDoubleClick onDrag onDragEnd onDragEnter onDragExit   
+onDragLeave onDragOver onDragStart onDrop onMouseDown onMouseEnter onMouseLeave   
+onMouseMove onMouseOut onMouseOver onMouseUp   
+
+
 
 Links:   
 https://reactjs.org/docs/faq-styling.html   
